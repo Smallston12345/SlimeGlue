@@ -87,8 +87,8 @@
             <url>https://repo.codemc.io/repository/maven-public/</url>
         </repository>
         <repository>
-            <id>lss233-mirror</id>
-            <url>https://lss233.littleservice.cn/repositories/minecraft</url>
+            <id>nyaacat-repo</id>
+            <url>https://ci.nyaacat.com/maven/</url>
         </repository>
     </repositories>
 
@@ -143,9 +143,9 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>com.github.Soldier233</groupId>
-            <artifactId>LockettePro</artifactId>
-            <version>5505be4</version>
+            <groupId>me.crafter.mc</groupId>
+            <artifactId>lockettepro</artifactId>
+            <version>2.15</version>
             <scope>provided</scope>
         </dependency>
         <dependency>

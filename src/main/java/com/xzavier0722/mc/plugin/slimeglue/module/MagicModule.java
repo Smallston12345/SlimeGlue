@@ -19,7 +19,9 @@ public class MagicModule extends ACompatibilityModule {
         addProtectionHandler(new IBlockProtectionHandler() {
             @Override
             public boolean canBreakBlock(OfflinePlayer player, Location location) {
-                verbose("canBreakBlock: player=" + player.getName() + ", loc=" + location);
+                // OfflinePlayer#getName() may load the player's data from disk. The name is
+                // only used for diagnostics here, so use the UUID which is already available.
+                verbose("canBreakBlock: player=" + player.getUniqueId() + ", loc=" + location);
                 return !isMagicBlock(location);
             }
         });
